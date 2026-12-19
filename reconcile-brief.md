@@ -5,7 +5,7 @@ You are helping one engineer move from a hand-run batch pipeline of agents to a 
 ## What you have
 
 - `north-star.md`: the target design and the reasons for it.
-- `build-plan.md`: a build order of 7 milestones, 14 epics and 83 tasks, each with a "Done when" test.
+- `build-plan.md`: a build order of 7 milestones, 14 epics and 82 tasks, each with a "Done when" test.
 - `<path to the summary>`: an account of what exists on this machine today. It covers the prompts, tools and lessons of the current pipeline, and the work in progress on a board, an event database and a scheduler.
 
 How far to trust each:

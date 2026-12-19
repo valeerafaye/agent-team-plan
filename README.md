@@ -5,7 +5,7 @@ Two documents for building a one-person agent team on Claude Code: where to end 
 | File | What it holds |
 | --- | --- |
 | [north-star.md](north-star.md) | The target: checks, task cards, the judge and review packet, state, roles and models, walls, phases, measures, and notes on the sources. |
-| [build-plan.md](build-plan.md) | The build order: 7 milestones, 14 epics and 83 tasks, each with a "Done when" test, plus measurement and risks. |
+| [build-plan.md](build-plan.md) | The build order: 7 milestones, 14 epics and 82 tasks, each with a "Done when" test, plus measurement and risks. |
 | [reconcile-brief.md](reconcile-brief.md) | The prompt for one planning session that reconciles the build plan with a summary of the system that already exists. Fill in the summary's path before use. |
 
 ## How to use them

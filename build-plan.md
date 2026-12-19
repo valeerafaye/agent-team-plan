@@ -4,7 +4,7 @@
 
 ## How to use this plan
 
-This plan turns the [north star](north-star.md) into 14 epics and 83 tasks, ordered so that your review time falls before anything is automated. The north star gives the reasons. This document gives the build order and a test for every step.
+This plan turns the [north star](north-star.md) into 14 epics and 82 tasks, ordered so that your review time falls before anything is automated. The north star gives the reasons. This document gives the build order and a test for every step.
 
 ### How it is laid out
 
@@ -72,7 +72,7 @@ Four decisions are fixed here so that build sessions do not reopen them: Opus 5.
 
 - Every run-time role and every Agent task uses Opus 5.5. Pass the effort level on every launch, starting at high, so it is recorded and never depends on a default.
 - The plan does not depend on Fable. Seven Pair tasks are checkpoints where a stronger or independent reviewer pays most. Use Fable 5.2 there if the budget allows. Otherwise use a fresh Opus 5.5 session at xhigh that did not write the thing under review.
-- Fable 5 is unplaced. Anthropic’s [model guide](https://platform.claude.com/docs/en/about-claude/models/choosing-a-model) says to start on Opus 5.5 and move to Fable 5.2 where results at xhigh or max fall short. It does not compare Fable 5 with Opus 5.5, so task 0A.8 tests both on your own drafts.
+- Fable 5 is unplaced. Anthropic’s [model guide](https://platform.claude.com/docs/en/about-claude/models/choosing-a-model) says to start on Opus 5.5 and move to Fable 5.2 where results at xhigh or max fall short. It does not compare Fable 5 with Opus 5.5.
 - Opus 5.5 runs every prompt, whichever model wrote it. Test each prompt on Opus 5.5 before use.
 
 | Checkpoint | What is written or reviewed | Why it gets the strongest model |
@@ -97,6 +97,8 @@ The new system is a fresh build with fresh data models. The old pipeline’s val
 | Task prompts | Mine for facts, then archive | Repo facts for CLAUDE.md and runbooks (0B.3). The prompts are rewritten as cards and role prompts. |
 | Orchestration code, state files, output formats | Archive | Nothing. The runner and event log replace them. |
 | The board, event database and scheduler in progress | Keep if they pass 3A.1 | The board must be computed from the log, never edited directly. |
+
+**A board in an external tracking tool is a view and an inbox, not the card store.** Cards live in the runner’s own store, where a claim is one atomic write and a worker cannot edit the check. The runner mirrors card status to the tool in one direction, and picks up new goals entered there as intake (4B.3). A goal in the tool is usually larger than a card, so each card records the goal it came from. Only the runner talks to the tool, and agents get no credentials for it.
 
 Old prompts are archived because they script steps for a batch run, where a card states a goal and a check. Run Claude Code’s `/doctor prompt-audit` on any instruction file you do carry over. The old pipeline itself keeps running until milestone 3 passes, because it builds milestones 0 and 1.
 
@@ -167,7 +169,6 @@ Each draft you review here becomes a labelled example. The judge is tested again
 | 0A.5 | Write the first criteria file from the judgment lines, in the evidence-asking form the north star shows. | At least ten criteria. Each can be answered from a diff or a command, and says when it applies. | Pair |
 | 0A.6 | Run an untuned judge over the same drafts, blind to your verdicts. | A table of your verdict beside the judge’s for every draft, with the count it passed that you sent back. | Agent |
 | 0A.7 | Record the baseline: median minutes per draft, share sent back, and untuned judge misses. | The three numbers sit at the top of the review log. | Agent |
-| 0A.8 | Compare Fable 5 with Opus 5.5 at xhigh as reviewers, on three drafts where you found real problems. | A table: of your findings, how many each model reproduced without hints. | Agent, scored by you |
 
 ### Epic 0B: harvest the old system
 
