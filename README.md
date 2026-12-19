@@ -18,5 +18,4 @@ Two documents for building a one-person agent team on Claude Code: where to end 
 
 - Both documents are dated 18 December 2026. Claude Code features are described as documented on that date.
 - Numbers in exit tests and "Done when" columns are starting bars, not measured values.
-- These files are exports. The live versions are the Claude Docs [North star](https://claude.ai/artifact/JtyGLX6Mbxzz4VeVRhyoSN) and [Build plan](https://claude.ai/artifact/RbgS8CxgFgAs9njmX3uw2R), and later edits there are not synced here.
 - The images in `img/` are snapshots of the diagrams in those documents.
